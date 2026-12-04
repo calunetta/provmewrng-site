@@ -4,7 +4,10 @@ The public website of **Prove Me Wrong**, a slide puzzle for Android (iOS coming
 <https://www.provmewrng.app/>.
 
 Plain static HTML and CSS, served by GitHub Pages from `main` (root). English only.
-No build step, no JavaScript, no analytics, no cookies of its own. The only outside content is the YouTube
+No build step, no analytics, no cookies of its own. One small script, `js/src.js`: `?src=tiktok` (or `youtube`, ...)
+in the address becomes the Google Play buttons' install referrer (`utm_source`), so Play Console counts installs per
+profile link; without it the buttons say `utm_source=website`. Profile links: `https://www.provmewrng.app/?src=tiktok`,
+`?src=youtube`. The only outside content is the YouTube
 videos, embedded in privacy-enhanced mode (`youtube-nocookie.com`).
 
 ## Layout
@@ -13,6 +16,7 @@ videos, embedded in privacy-enhanced mode (`youtube-nocookie.com`).
 | `index.html` | The home page. |
 | `404.html` | Page not found. |
 | `css/site.css` | The one style sheet. |
+| `js/src.js` | Tags the Play buttons with `?src` (install referrer). |
 | `img/` | Logo, icons, screenshots, the Google Play badge (Google's artwork, unaltered), `og.jpg` (1200x630 share image). |
 | `fonts/` | Lilita One with its licence (SIL OFL 1.1). |
 | `CNAME` | `www.provmewrng.app` (GitHub Pages custom domain). |
