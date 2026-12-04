@@ -1,0 +1,145 @@
+/* www.provmewrng.app: dark warm cave, cream text, candle orange, brass. One sheet, no frameworks. */
+@font-face {
+  font-family: "Lilita One";
+  src: url("../fonts/LilitaOne-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+:root {
+  --bg: #1b1410;
+  --bg-deep: #120d0a;
+  --panel: #2a1f18;
+  --line: #4a3626;
+  --text: #f3e6c8;
+  --muted: #cdbb98;
+  --accent: #e8571f;
+  --accent-hi: #ff7a3c;
+  --brass: #c9a24a;
+  --chip: #3a2a1f;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  background: radial-gradient(ellipse at 50% -10%, #4a2c18 0%, var(--bg) 45%, var(--bg-deep) 100%) fixed;
+  color: var(--text);
+  font: 17px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+h1, h2, h3, .nav a, .pill, .tag, .dare, .beat, .more a {
+  font-family: "Lilita One", system-ui, sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+}
+
+a { color: inherit; }
+img { max-width: 100%; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* nav */
+.nav { display: flex; align-items: center; gap: 28px; padding: max(16px, env(safe-area-inset-top)) 0 16px; }
+.nav .home img { width: 44px; height: 44px; border-radius: 10px; display: block; }
+.nav .links { display: flex; gap: 22px; margin-left: auto; }
+.nav .links a { text-decoration: none; color: var(--brass); font-size: 17px; }
+.nav .links a:hover { color: var(--accent-hi); }
+
+/* hero */
+.hero { display: grid; grid-template-columns: 1fr 1.15fr; gap: 48px; align-items: center; padding: 28px 0 64px; }
+.hero h1 { margin: 0; }
+.hero .title { width: 100%; max-width: 440px; height: auto; display: block; filter: drop-shadow(0 6px 18px rgba(0, 0, 0, 0.45)); }
+.dare { font-size: 30px; line-height: 1.2; margin: 22px 0 10px; }
+.dare em { font-style: normal; color: var(--accent-hi); }
+.sub { color: var(--muted); margin: 0 0 22px; max-width: 470px; }
+.badges { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.badges .gp { display: block; line-height: 0; }
+.badges .gp img { height: 84px; width: auto; display: block; margin: -12px -10px; }
+.pill {
+  display: inline-flex; align-items: center; height: 58px; padding: 0 20px; border-radius: 10px;
+  border: 2px dashed rgba(205, 187, 152, 0.5); color: var(--muted); font-size: 17px; margin-left: 14px;
+}
+.fine { font-size: 13px; color: var(--muted); margin: 14px 0 0; opacity: 0.85; }
+
+.video {
+  position: relative; aspect-ratio: 16 / 9; border-radius: 18px; overflow: hidden; background: #000;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55), 0 0 0 3px var(--brass);
+}
+.video iframe, .short iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+/* bands */
+section.band { padding: 64px 0; scroll-margin-top: 8px; }
+section.band.alt { background: rgba(0, 0, 0, 0.22); }
+h2 { font-size: 40px; line-height: 1.15; margin: 0 0 8px; text-align: center; }
+.lead { text-align: center; color: var(--muted); margin: 0 auto 36px; max-width: 640px; }
+
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.card { background: var(--panel); border-radius: 18px; overflow: hidden; border: 2px solid var(--line); }
+.card img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+.card .in { padding: 16px 18px 20px; }
+.card h3 { margin: 0 0 6px; font-size: 24px; }
+.card p { margin: 0; color: var(--muted); font-size: 16px; }
+.num {
+  display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 50%;
+  background: var(--accent); color: #fff; margin-right: 8px; font-size: 18px; vertical-align: 2px;
+}
+
+.shorts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; max-width: 860px; margin: 0 auto; }
+.short { position: relative; aspect-ratio: 9 / 16; border-radius: 16px; overflow: hidden; background: #000;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45), 0 0 0 3px var(--brass); }
+.more { text-align: center; margin: 26px 0 0; }
+.more a { color: var(--brass); font-size: 18px; }
+
+.gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.gallery figure { margin: 0; }
+.gallery img { width: 100%; height: auto; aspect-ratio: 1614 / 944; object-fit: cover; border-radius: 14px; display: block; box-shadow: 0 0 0 2px var(--line); }
+.gallery figcaption { color: var(--muted); font-size: 15px; margin-top: 8px; text-align: center; }
+
+.challenge { display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; align-items: center; }
+.challenge h2 { text-align: left; }
+.challenge ol { padding-left: 22px; margin: 14px 0 0; color: var(--muted); }
+.challenge li { margin-bottom: 8px; }
+.challenge b { color: var(--text); }
+.linkcard { background: var(--panel); border-radius: 20px; padding: 26px; border: 3px solid var(--brass); text-align: center; }
+.linkcard .tag { color: var(--accent-hi); font-size: 18px; }
+.linkcard .beat { font-size: 46px; line-height: 1.1; margin: 6px 0; }
+.code { display: inline-block; font: 600 18px ui-monospace, Menlo, Consolas, monospace; background: var(--chip); padding: 8px 14px; border-radius: 10px; margin: 8px 0 4px; }
+.url { font-size: 14px; color: var(--muted); overflow-wrap: anywhere; }
+
+.cta { text-align: center; }
+.cta h2 { font-size: 52px; }
+.cta .badges { justify-content: center; margin-top: 22px; }
+
+footer { border-top: 1px solid rgba(201, 162, 74, 0.35); padding: 28px 0 max(40px, env(safe-area-inset-bottom)); font-size: 14px; color: var(--muted); }
+footer .row { display: flex; gap: 10px 22px; flex-wrap: wrap; align-items: center; }
+footer .sp { margin-left: auto; }
+footer p { margin: 12px 0 0; font-size: 12px; opacity: 0.8; }
+
+/* not-found page */
+.lost { text-align: center; padding: 80px 0; }
+.lost .title { max-width: 320px; height: auto; }
+.lost a { color: var(--brass); font-family: "Lilita One", system-ui, sans-serif; font-size: 20px; }
+
+@media (max-width: 760px) {
+  .nav .links { display: none; }
+  .hero { grid-template-columns: 1fr; gap: 26px; padding-top: 4px; text-align: center; }
+  .hero .title { max-width: 300px; margin: 0 auto; }
+  .sub { margin-left: auto; margin-right: auto; }
+  .badges { justify-content: center; }
+  .pill { margin-left: 0; }
+  .dare { font-size: 25px; }
+  h2 { font-size: 32px; }
+  section.band { padding: 48px 0; }
+  .steps { grid-template-columns: 1fr; }
+  .shorts { grid-template-columns: repeat(3, 70%); overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 4px 12px; }
+  .short { scroll-snap-align: center; }
+  .gallery { grid-template-columns: 1fr; }
+  .challenge { grid-template-columns: 1fr; gap: 24px; }
+  .challenge h2 { text-align: center; }
+  .linkcard .beat { font-size: 38px; }
+  .cta h2 { font-size: 40px; }
+  footer .sp { margin-left: 0; }
+}
