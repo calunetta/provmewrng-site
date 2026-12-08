@@ -50,15 +50,16 @@
 <ul>
 <li>Contract performance: the server data above is needed to give you the game's daily caves, leaderboards, claims, leagues, progress on a new phone and the purchases you made.</li>
 <li>Legitimate interests: keeping the game fair and secure (checking runs and purchases, stopping abuse, fraud and refunded purchases), provided those interests are not overridden by your rights.</li>
-<li>Consent: for personalised ads (see "Ads and your consent"). You may withdraw consent at any time without affecting processing before withdrawal.</li>
+<li>Consent: for personalised ads and, in the EEA, the UK and Switzerland, for counting which link or video your install came from (see "Ads and your consent" and "Install count"). You may withdraw consent at any time without affecting processing before withdrawal.</li>
+<li>Legitimate interests also cover, outside the EEA, the UK and Switzerland, counting which link or video an install came from, to know which videos bring players ("Install count").</li>
 <li>Legal obligation: to comply with laws or government requests.</li>
 </ul>
 <h2>Cookies and similar technologies</h2>
-<p>The game itself uses no cookies, pixels or analytics. Google's ad SDK (AdMob) uses the advertising ID and similar technologies to show and measure ads. In the EEA, the UK and Switzerland the ad SDK starts only after Google's consent form allows ads, and personalised ads only with your consent.</p>
+<p>The game itself uses no cookies or pixels and has no analytics SDK; the only thing it counts is where an install came from (see "Install count"). Google's ad SDK (AdMob) uses the advertising ID and similar technologies to show and measure ads. In the EEA, the UK and Switzerland the ad SDK starts only after Google's consent form allows ads, and personalised ads only with your consent.</p>
 <h2>Automated decision-making and profiling</h2>
 <p>The server checks each run by replaying its moves, and refuses a run that is not possible under the game's rules. A refused run does not count: not on the leaderboard, not in a league, and it wins no claim or challenge. It has no other effect on you. If you think a run was refused wrongly, write to the email above and a person will look at it.</p>
 <h2>What information does the Application collect automatically?</h2>
-<p>The game sends the Service Provider's server: your device key, the two-word name the game made up for you and the look your candle wears, your daily runs (moves and scores), the caves you publish and your attempts and clears on claims, your progress and XP, after a purchase Google Play's purchase token (the server keeps only its hash), and, if you sign in to Play Games, a one-time Google code the server swaps for your Play Games player id (the code is used once and not stored). The game has no analytics and no crash-reporting service of its own. Google's services built into the game collect some data automatically:</p>
+<p>The game sends the Service Provider's server: your device key, the two-word name the game made up for you and the look your candle wears, your daily runs (moves and scores), the caves you publish and your attempts and clears on claims, your progress and XP, after a purchase Google Play's purchase token (the server keeps only its hash), and, if you sign in to Play Games, a one-time Google code the server swaps for your Play Games player id (the code is used once and not stored). Once per install it also sends the campaign tags of the link the game was installed from (see "Install count"). The game has no analytics SDK and no crash-reporting service of its own. Google's services built into the game collect some data automatically:</p>
 <ul>
 <li>Google Mobile Ads (AdMob) and Google's consent tool (UMP): the advertising ID, the IP address (approximate location, country level), device and app information, how you interact with ads, and ad diagnostics. They are used to show ads, measure them and prevent fraud. On newer Android phones the ad SDK may also use Android's ad topics and ad attribution (Privacy Sandbox); you can switch them off in Android settings (Privacy, Ads). Google's consent form can appear the first time you open the game; the ad SDK starts only once that form allows ads. Forced ads start only after your first day of play, and never for players who bought the Candle pack.</li>
 <li>Google Play Billing: when you buy a pack, costume or season pass, the purchase record (product, order number and purchase token). Google holds your payment details; the Service Provider never sees them.</li>
@@ -78,6 +79,9 @@
 <li>Ad data is shared with Google for advertising, as described above.</li>
 </ul>
 <p>The Service Provider does not sell your personal information for money. Third-party advertising SDKs may share device identifiers for ad delivery as described above.</p>
+<h2>Install count</h2>
+<p>When you install the game from a link (for example a video's link or a shared cave), Google Play keeps the campaign tags of that link, such as the platform and the series (for example: youtube, ragebait). The game reads them from Google Play's install referrer (each time it opens, until the count has been sent) and sends four of them to the server, once: source, medium, campaign and content. Nothing else of the referrer is read or sent: no click ids, times or device ids. The server checks each tag against a short list of known values (anything else counts as "other") and adds one to a count for that week and those tags. The tags are not stored with your account, and a count holds no account id, name or key; the server keeps only a yes/no mark on your account, so your install is counted once, and the mark is deleted with your account. The counts are kept, also after you delete your data, because they hold no account id. They are counted per week, not per day, so a count is harder to link to one install, but while few people install in a week a count of one could still be linked to the one person who installed, so the counts are not anonymous.</p>
+<p>In the EEA, the UK and Switzerland this needs your consent: the game reads the install referrer only if you agreed to it in Google's consent form (the same form as for ads). If you refuse, or have not answered, the game does not read it and nothing is sent. Elsewhere the game counts the install without asking, on the basis of legitimate interest (knowing which videos bring players). You can withdraw consent at any time with the AD PRIVACY button in the game's Settings; the game then reads and sends nothing more, and what was counted before holds no account id.</p>
 <h2>Ads and your consent</h2>
 <p>In the EEA, the UK and Switzerland, the game asks for your consent before ads use your data (Google's consent form). If you refuse, you get limited, non-personalised ads, or none. You can change your choice at any time with the AD PRIVACY button in the game's Settings.</p>
 <h2>International Data Transfers</h2>
@@ -109,6 +113,7 @@
 <li><strong>The list of refunded purchases</strong> (scrambled token copy and time, no account) is kept, also after you delete your data, so a refunded purchase cannot be sent in again.</li>
 <li><strong>An account not used for 24 months</strong> is removed completely, the same as a delete.</li>
 <li><strong>Merge copies</strong> (when two of your accounts merge): 30 days.</li>
+<li><strong>Install counts</strong> (the weekly counts by campaign, no account id): kept, also after you delete your data. The yes/no mark that your install was counted goes with your account.</li>
 <li><strong>Totals</strong> such as "1,204 tried" hold no player. They stay for 30 days, also after you delete your data, because you did try that cave.</li>
 <li><strong>After you delete your data, copies can linger:</strong> in backups up to <strong>14 days</strong> (hourly copies up to 48 hours, nightly copies up to 14 days), then they are gone; in the server's working files, usually minutes to hours until overwritten; and a short list of deleted random account ids and scrambled device keys, with nothing else about you, kept 14 days so a restore cannot bring your account back and a phone that still has the game is told the account was deleted. If the server is lost within an hour of your delete, please ask again.</li>
 <li>On your phone, the game's data stays until you uninstall the game or clear its storage.</li>
@@ -130,7 +135,7 @@
 <h2>How will you be informed of changes to this Privacy Policy?</h2>
 <p>You can open this policy at any time in the game: Settings, <strong>PRIVACY</strong>.</p>
 <p>The Service Provider may update this policy. Material changes are posted here with a new effective date before they apply, and, where the law requires, your consent is asked first. Previous versions are available on request at prov.me.wrng@gmail.com.</p>
-<p>This privacy policy is effective as of 2026-12-05</p>
+<p>This privacy policy is effective as of 2026-12-08</p>
 <h2>What are your GDPR data protection rights?</h2>
 <p>Under the GDPR, you have the following rights:</p>
 <ul>
