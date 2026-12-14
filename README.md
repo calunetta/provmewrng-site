@@ -7,7 +7,8 @@ Plain static HTML and CSS, served by GitHub Pages from `main` (root). English on
 No build step, no analytics, no cookies of its own. One small script, `js/src.js`: `?src=tiktok` (or `youtube`, ...)
 in the address becomes the Google Play buttons' install referrer (`utm_source`), so Play Console counts installs per
 profile link; without it the buttons say `utm_source=website`. Profile links: `https://www.provmewrng.app/?src=tiktok`,
-`?src=youtube`. The only outside content is the YouTube
+`?src=youtube`. The "Try 3 caves" links go to the browser playable on the other site, `https://provmewrng.app/play/`
+(built in the game repo, 9.36), with `?src=website` (or the visitor's own `src`), which its Play buttons carry on. The only outside content is the YouTube
 videos, embedded in privacy-enhanced mode (`youtube-nocookie.com`).
 
 ## Layout
